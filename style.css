@@ -1,0 +1,6 @@
+:root{--fg:#2b2226;--muted:#6b5d63;--bg:#faf8f9;--line:#d6c8ce;--accent:#a08898}
+@media (prefers-color-scheme:dark){:root{--fg:#eee6ea;--muted:#b3a5ab;--bg:#1d181a;--line:#3a3034}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.1rem;margin:32px 0 8px;border-top:1px solid var(--line);padding-top:24px}
+p,li{color:var(--fg)}.muted{color:var(--muted);font-size:.9rem}a{color:var(--accent)}
